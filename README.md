@@ -1,5 +1,11 @@
 # DunphyBench: Toward Long-Horizon Embodied Decision-Making with Multimodal Memory Management
 
+<p align="center">
+  <a href="https://dunphy-bench.github.io"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-1f8f84?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://huggingface.co/datasets/bx6d/dunphybench-eval"><img alt="Benchmark Data" src="https://img.shields.io/badge/Benchmark-Data-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=black"></a>
+  <a href="https://huggingface.co/datasets/bx6d/dunphybench-agent-runs"><img alt="Agent Traces" src="https://img.shields.io/badge/Agent-Traces-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=black"></a>
+</p>
+
 ![DunphyBench task and MeMento](docs/images/teaser.png)
 
 **DunphyBench** casts long-horizon embodied decision-making as house selection. A user states R requirements. The agent

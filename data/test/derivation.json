@@ -1,0 +1,110 @@
+{
+  "N1M4_explicit.json": {
+    "parent": "N1M19_explicit.json",
+    "parent_sha256": "b894f886d1375fc771ad693a0c2f5724485a1ef91a5fafb5a6e01a1e80fd2345",
+    "from_M": 19,
+    "M": 4,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "cff8f6763d569ca8ccde9729450a43d1ef3ef5c4aeb49e4f5b09c9edf90ffd54"
+  },
+  "N1M4_implicit.json": {
+    "parent": "N1M19_implicit.json",
+    "parent_sha256": "7a3d16d0b9dd7d844d89ef84696930901d6b9ca66f87eb826fec2b9eb552982a",
+    "from_M": 19,
+    "M": 4,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "633acadbc5d50a16dafb21c0c59a432d69c32b6459daabd4568c157f9621b4bc"
+  },
+  "N1M9_explicit.json": {
+    "parent": "N1M19_explicit.json",
+    "parent_sha256": "b894f886d1375fc771ad693a0c2f5724485a1ef91a5fafb5a6e01a1e80fd2345",
+    "from_M": 19,
+    "M": 9,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "b4f0b9ac0d02fec8387efee017aef3493b186d3b6aac0d5c7199c2448307c9b3"
+  },
+  "N1M9_implicit.json": {
+    "parent": "N1M19_implicit.json",
+    "parent_sha256": "7a3d16d0b9dd7d844d89ef84696930901d6b9ca66f87eb826fec2b9eb552982a",
+    "from_M": 19,
+    "M": 9,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "7a0577daa6624f681adb719df6a429ce89c791357fcb314a38d4932a779b2142"
+  },
+  "N3M4_explicit.json": {
+    "parent": "N3M19_explicit.json",
+    "parent_sha256": "ab273812e6c403e52523da1ccaabac46f6b63e799059ec4410c32a741288a79a",
+    "from_M": 19,
+    "M": 4,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "337684fe30b95992377b8a31ec4e97c80dacbefc57cff4dac18da83f16b12ee3"
+  },
+  "N3M4_implicit.json": {
+    "parent": "N3M19_implicit.json",
+    "parent_sha256": "c087db2f2ec4cacc466aacd9b4318dc4061f14ceac24fe91e39a941e78f10bd4",
+    "from_M": 19,
+    "M": 4,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "0a3eae64a8452448ad77ac5f6415fceba14fc95ceb11b758a2ef5ea0ce35a9bf"
+  },
+  "N3M9_explicit.json": {
+    "parent": "N3M19_explicit.json",
+    "parent_sha256": "ab273812e6c403e52523da1ccaabac46f6b63e799059ec4410c32a741288a79a",
+    "from_M": 19,
+    "M": 9,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "76be26680434f025fd8f9f08a9206e705c5c30232f5aef76e452d869963cfe95"
+  },
+  "N3M9_implicit.json": {
+    "parent": "N3M19_implicit.json",
+    "parent_sha256": "c087db2f2ec4cacc466aacd9b4318dc4061f14ceac24fe91e39a941e78f10bd4",
+    "from_M": 19,
+    "M": 9,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "41e16d4ba4e151c7b528acece84587552c5952cbeac0938647f8c4f1af0ebd9d"
+  },
+  "N5M4_explicit.json": {
+    "parent": "N5M19_explicit.json",
+    "parent_sha256": "fa093da7b09a215f4fae5526abd7969171b43eac210ddb034f73a28b7ca52d5c",
+    "from_M": 19,
+    "M": 4,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "bba383c253154c6a5001c7f4d315a80c6f3b9713c86513eaf5ff28db5f1a0fc4"
+  },
+  "N5M4_implicit.json": {
+    "parent": "N5M19_implicit.json",
+    "parent_sha256": "ad889f72a26a42dbafb3de032302566346652c08489c77266bebd71b07aec419",
+    "from_M": 19,
+    "M": 4,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "e0e7f147d1b2558d557c216d49d15e6bbe912e9c01ccfd117701781335bc70df"
+  },
+  "N5M9_explicit.json": {
+    "parent": "N5M19_explicit.json",
+    "parent_sha256": "fa093da7b09a215f4fae5526abd7969171b43eac210ddb034f73a28b7ca52d5c",
+    "from_M": 19,
+    "M": 9,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "c141297c0b00069f53a06b12512adb602eda4d22a55ffd5fd85d9192a9dafc9c"
+  },
+  "N5M9_implicit.json": {
+    "parent": "N5M19_implicit.json",
+    "parent_sha256": "ad889f72a26a42dbafb3de032302566346652c08489c77266bebd71b07aec419",
+    "from_M": 19,
+    "M": 9,
+    "seed": 42,
+    "method": "per (instance, tier): first M of a permutation seeded by f'{seed}:{instance_id}:{tier}'; stored order kept",
+    "sha256": "b795fea71dadbc07c4c518f5b3fd754984af88d4f4dbaaa4d74a531d7cb1a379"
+  }
+}

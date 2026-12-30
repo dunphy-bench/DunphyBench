@@ -1,0 +1,1237 @@
+{
+  "files": {
+    "N1M19_explicit.json": {
+      "sha256": "b894f886d1375fc771ad693a0c2f5724485a1ef91a5fafb5a6e01a1e80fd2345",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N1M19_implicit.json": {
+      "sha256": "7a3d16d0b9dd7d844d89ef84696930901d6b9ca66f87eb826fec2b9eb552982a",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N3M19_explicit.json": {
+      "sha256": "ab273812e6c403e52523da1ccaabac46f6b63e799059ec4410c32a741288a79a",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N3M19_implicit.json": {
+      "sha256": "c087db2f2ec4cacc466aacd9b4318dc4061f14ceac24fe91e39a941e78f10bd4",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N5M19_explicit.json": {
+      "sha256": "fa093da7b09a215f4fae5526abd7969171b43eac210ddb034f73a28b7ca52d5c",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N5M19_implicit.json": {
+      "sha256": "ad889f72a26a42dbafb3de032302566346652c08489c77266bebd71b07aec419",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N1M9_explicit.json": {
+      "sha256": "b4f0b9ac0d02fec8387efee017aef3493b186d3b6aac0d5c7199c2448307c9b3",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N1M9_implicit.json": {
+      "sha256": "7a0577daa6624f681adb719df6a429ce89c791357fcb314a38d4932a779b2142",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N3M9_explicit.json": {
+      "sha256": "76be26680434f025fd8f9f08a9206e705c5c30232f5aef76e452d869963cfe95",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N3M9_implicit.json": {
+      "sha256": "41e16d4ba4e151c7b528acece84587552c5952cbeac0938647f8c4f1af0ebd9d",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N5M9_explicit.json": {
+      "sha256": "c141297c0b00069f53a06b12512adb602eda4d22a55ffd5fd85d9192a9dafc9c",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N5M9_implicit.json": {
+      "sha256": "b795fea71dadbc07c4c518f5b3fd754984af88d4f4dbaaa4d74a531d7cb1a379",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N1M4_explicit.json": {
+      "sha256": "cff8f6763d569ca8ccde9729450a43d1ef3ef5c4aeb49e4f5b09c9edf90ffd54",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N1M4_implicit.json": {
+      "sha256": "633acadbc5d50a16dafb21c0c59a432d69c32b6459daabd4568c157f9621b4bc",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N3M4_explicit.json": {
+      "sha256": "337684fe30b95992377b8a31ec4e97c80dacbefc57cff4dac18da83f16b12ee3",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N3M4_implicit.json": {
+      "sha256": "0a3eae64a8452448ad77ac5f6415fceba14fc95ceb11b758a2ef5ea0ce35a9bf",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N5M4_explicit.json": {
+      "sha256": "bba383c253154c6a5001c7f4d315a80c6f3b9713c86513eaf5ff28db5f1a0fc4",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    },
+    "N5M4_implicit.json": {
+      "sha256": "e0e7f147d1b2558d557c216d49d15e6bbe912e9c01ccfd117701781335bc70df",
+      "n_instances": 25,
+      "ok": true,
+      "checks": {
+        "schema": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "requirements": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "pool_sizes": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "houses": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "rescore": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "unique_golden": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "tier_windows": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "hard_diversity": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "goldens_unique": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "jaccard": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        },
+        "nested_in_parent": {
+          "ok": true,
+          "n_fail": 0,
+          "examples": []
+        }
+      }
+    }
+  },
+  "cross_file": {
+    "ok": true,
+    "checks": {
+      "same_instances_across_M": {
+        "ok": true,
+        "n_fail": 0,
+        "examples": []
+      },
+      "nested_M": {
+        "ok": true,
+        "n_fail": 0,
+        "examples": []
+      },
+      "derivation_hashes": {
+        "ok": true,
+        "n_fail": 0,
+        "examples": []
+      },
+      "feature_cache": {
+        "ok": true,
+        "n_fail": 0,
+        "examples": []
+      }
+    },
+    "golden_overlap_with_smallest_N": {
+      "explicit": {
+        "N1": 25,
+        "N3": 25,
+        "N5": 25,
+        "all_N": 25
+      },
+      "implicit": {
+        "N1": 25,
+        "N3": 24,
+        "N5": 17,
+        "all_N": 17
+      }
+    }
+  },
+  "ok": true,
+  "feature_cache": {
+    "path": "cache/feature_vectors_train.json",
+    "sha256": "28badf5fb9578da5b54ab23cea808548b08e5427d2f0879800be7284bbe7c3fe"
+  },
+  "settings": {
+    "expect_instances": 25,
+    "tier_fractions": [
+      0.3,
+      0.6,
+      0.9
+    ],
+    "jaccard_max": 0.8,
+    "min_rooms": 3,
+    "prefix_refs": {},
+    "identical_refs": {}
+  },
+  "validated_at": "2026-12-30T19:01:52+00:00"
+}

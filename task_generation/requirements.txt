@@ -1,0 +1,4 @@
+# python >= 3.10
+prior>=1.0.3      # stage 1 only: downloads ProcTHOR-10K (needs git and network access to GitHub)
+openai>=1.0       # the LLM client (OpenAI, Gemini's OpenAI-compatible endpoint, or a local vLLM server)
+tqdm

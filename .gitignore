@@ -1,0 +1,11 @@
+**/__pycache__
+*.pyc
+*.pdf
+
+# secrets and run outputs (never commit)
+api_key.txt
+data/test/cache/
+*.key
+results/
+work/
+data/eval/

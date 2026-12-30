@@ -1,0 +1,14 @@
+{
+ "name": "example_small",
+ "description": "A small fresh design to try the pipeline on: N in {1, 2} requirements per category, M = 9 distractors per tier with M = 4 derived, 3 instances per track (about a dozen LLM calls).",
+ "dataset": {"features": "work/procthor-10k/feature_vectors_train.json"},
+ "N": [1, 2],
+ "M": 9,
+ "derive_M": [4],
+ "tracks": ["explicit", "implicit"],
+ "instances_per_track": 3,
+ "seed": 7,
+ "golden": {"min_rooms": 3, "goldens_per_mix": 8},
+ "llm": {"model": "gemini-4-argon", "key_file": "../api_key.txt", "rounds": 2, "cache_dir": "work/llm_cache"},
+ "output_dir": "work/datasets/example_small"
+}

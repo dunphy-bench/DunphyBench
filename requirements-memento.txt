@@ -1,0 +1,17 @@
+# Model-side env for MeMento (training, memory services) and the vLLM policy servers.
+# Versions of the paper's runs (Python 3.10, CUDA 13); unpinned packages were not recorded.
+vllm==0.32.*                 # brings torch 2.13 (cu130)
+transformers==5.19.*
+accelerate
+peft                         # LoRA record-writer baseline
+flash-linear-attention==0.5.2
+causal-conv1d==1.7.0         # built from source against the installed torch
+safetensors
+huggingface_hub
+scikit-learn
+numpy
+pillow
+openai
+fastapi
+uvicorn
+pydantic

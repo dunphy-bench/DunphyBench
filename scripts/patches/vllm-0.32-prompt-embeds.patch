@@ -1,0 +1,26 @@
+--- a/vllm/renderers/chat_utils.py
++++ b/vllm/renderers/chat_utils.py
+@@ -103,7 +103,9 @@
+ }
+ 
+ 
+-PROMPT_EMBEDS_PLACEHOLDER_TOKEN: Final[str] = "<prompt_embeds>"
++# patch for this repo: a model whose tokenizer fills its embedding table (Gemma 4: 262,144 of 262,144) has no id left for a
++# new "<prompt_embeds>" token; VLLM_PROMPT_EMBEDS_TOKEN names an existing unused special token to use instead.
++PROMPT_EMBEDS_PLACEHOLDER_TOKEN: Final[str] = __import__("os").environ.get("VLLM_PROMPT_EMBEDS_TOKEN") or "<prompt_embeds>"
+ """The special token used as a placeholder for each embedding
+ position during chat template rendering.
+ 
+--- a/vllm/model_executor/models/qwen3_vl.py
++++ b/vllm/model_executor/models/qwen3_vl.py
+@@ -3086,6 +3086,10 @@
+         multimodal_embeddings: MultiModalEmbeddings,
+         is_multimodal: torch.Tensor,
+     ) -> tuple[torch.Tensor, MultiModalEmbeddings]:
++        # patch for this repo: prompt_embeds items are visual_dim wide (no deepstack part); give them zero deepstack features
++        full = self.visual_dim + self.multiscale_dim
++        multimodal_embeddings = [x if x.shape[-1] == full else torch.cat([x, x.new_zeros(x.shape[0], self.multiscale_dim)], dim=-1)
++                                 for x in multimodal_embeddings]
+         visual_lens = [len(x) for x in multimodal_embeddings]
+         multimodal_embeddings_cat = torch.cat(multimodal_embeddings, dim=0)
+ 
